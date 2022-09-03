@@ -1,27 +1,21 @@
 # Commands
 
-## File Reader: Read
+## Download Files
 
-Returns a stringified array of a specified directory's files or folders. File type filtering supported!
+Downloads a specified file url into a directory of your choosing!
 
 ### Parameters
 
 |Box Name       |Type    |required?|Description          |
 |---------------|--------|---------|---------------------|
-| Save Stringified Array Variable | _string_ | ✔ | Variable name to save the returned stringified array to.|
-| Read Type | _Dropdown_ | ✔ | Choose whether you want to read Files, or Folders! |
-| Extension Type (optional) | _string_ | ❌ | Optional filter to apply to **Read Type: Files** only. Choose what file type to be returned! |
-| Path to Read | _string_ | ✔ | Directory to search in. This is an absolute path, so you can check any directory you want! |
+| Direct URL | _string_ | ✔ | The Direct URL link containing the download to your file. This needs to be a direct link, such as "https://i.imgur.com/9clMPaY.png" or "https://github.com/SAMMISolutions/SAMMI-Official/releases/download/2022.4.2/SAMMI.2022.4.2-x64.zip"|
+| Save File Directory | _string_| ✔ | Where you want your downloaded file to be saved! this is a direct path, not a relative one, so include the full filepath! (or use `global.main_directory` to get your current SAMMI directory) |
+| File Name | _string_ | ❌ | Optional filename! If left blank, it will use the name and file extension in the download link.<br><br>⚠ If specifying custom filename, make sure to put the extension type at the end! |
 
-### Response
-
-|Value|Type|Description|
-|-|-|-|
-|`variablenamehere`|_string_|A stringified array containing either files or folders with optional filters applied.<br><br>⚠ WARNING! After retrieval, please use `Parse Array/Object` in order to get a workable array.|
 
 ### Example Usage 📝
 #### Input:
-![An example of Folder Reader: Read usage](https://i.imgur.com/WCYCf5D.png)
+![An example of "Download Files" usage](https://i.imgur.com/TyxeU5W.png)
 
 #### Output:
-![Folder Reader: Read output](https://i.imgur.com/W8QjfbA.png)
+!["Download Files" output](https://i.imgur.com/u4Zk5Mg.png)
