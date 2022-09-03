@@ -6,8 +6,8 @@
   * [Updating](https://github.com/Landiie/SAMMI-File-Downloader/wiki#updating)
 
 ### Updating
-  * [Updating Procedure](https://github.com/Landiie/LB2-Gamepad-Triggers/wiki/Updating)
+  * [Updating Procedure](https://github.com/Landiie/SAMMI-File-Downloader/wiki/Updating)
 
 ## **Docs**
 ### **Commands**
-* [Folder Reader: Read](https://github.com/Landiie/SAMMI-File-Downloader/wiki/Documentation#file-reader-read)
+* [Download Files](https://github.com/Landiie/SAMMI-File-Downloader/wiki/Documentation#download-files)
