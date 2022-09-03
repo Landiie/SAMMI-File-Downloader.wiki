@@ -39,4 +39,4 @@ To update this extension, please follow the steps below!
 
 
 ## Usage
-Visit the [docs](https://github.com/Landiie/SAMMI-Folder-Reader/wiki/Documentation) for usage!
+Visit the [docs](https://github.com/Landiie/SAMMI-File-Downloader/wiki/Documentation) for usage!
