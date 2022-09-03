@@ -6,7 +6,7 @@
   * [Updating](https://github.com/Landiie/SAMMI-File-Downloader/wiki#updating)
 
 ### Updating
-  * [Updating Procedure](https://github.com/Landiie/SAMMI-File-Downloader/wiki/Updating)
+  * [Updating Procedure](https://github.com/Landiie/SAMMI-File-Downloader/wiki#Updating-procedure)
 
 ## **Docs**
 ### **Commands**
