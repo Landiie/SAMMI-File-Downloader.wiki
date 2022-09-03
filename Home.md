@@ -2,7 +2,7 @@
 
 ## Installation
 
-1. Download the .sef file from my Ko-Fi shop here: [SAMMI Folder Reader](https://ko-fi.com/s/a028695b63).
+1. Download the .sef file from my Ko-Fi shop here: [SAMMI File Downloader](https://ko-fi.com/s/3e5094f300).
 2. Place in `(SAMMI Installation)\bridge\extensions` (Recommended, not required)
 3. Install the .sef file via the left hand side menu of the core, clicking the bridge button, then clicking "Install an Extension".
 
